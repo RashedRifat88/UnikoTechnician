@@ -88,6 +88,9 @@ public class NotificationsActivity extends AppCompatActivity {
 //        }
 //
 //    }
+
+
+
     private void initComponents() {
 
         binding.imgBack.setOnClickListener(v -> finish());
